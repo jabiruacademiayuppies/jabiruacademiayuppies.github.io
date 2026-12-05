@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: Replace with your article description -->
+  <meta name="description" content="Write a short description of your article here.">
+
+  <meta name="theme-color" content="#102b4e">
+
+  <!-- EDIT: Replace with your article title -->
+  <title>ARTICLE TITLE | JAY</title>
+
+  <style>
+    :root {
+      --navy:#102b4e;
+      --blue:#244e78;
+      --gold:#c5a45e;
+      --light:#f4f6f9;
+      --text:#273548;
+      --muted:#65758a;
+      --border:#e1e6ed;
+      --white:#fff;
+    }
+
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+
+    body {
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      color:var(--text);
+      line-height:1.75;
+      background:#fff;
+    }
+
+    a { color:#244e78; }
+
+    .topbar {
+      background:var(--navy);
+      color:#fff;
+      padding:9px 6%;
+      font-size:12px;
+      letter-spacing:1px;
+    }
+
+    header {
+      padding:22px 6%;
+      border-bottom:1px solid var(--border);
+    }
+
+    .brand, nav .inner, main {
+      max-width:900px;
+      margin:auto;
+    }
+
+    .brand h1 {
+      margin:0;
+      color:var(--navy);
+      font:bold clamp(22px,4vw,32px)/1.3 Georgia,serif;
+      letter-spacing:1px;
+    }
+
+    .brand p {
+      margin:5px 0 0;
+      color:#a17d37;
+      font-size:13px;
+      font-weight:bold;
+      letter-spacing:2px;
+    }
+
+    nav {
+      background:var(--navy);
+      padding:0 6%;
+    }
+
+    nav .inner {
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      padding:13px 0;
+    }
+
+    nav a {
+      color:#fff;
+      text-decoration:none;
+      font-size:12px;
+      font-weight:bold;
+    }
+
+    nav a:hover { color:#f2d99e; }
+
+    main { padding:48px 24px 70px; }
+
+    .crumb {
+      color:var(--muted);
+      font-size:13px;
+      margin-bottom:20px;
+    }
+
+    .crumb a { text-decoration:none; }
+
+    .category {
+      color:#96712f;
+      font-size:12px;
+      font-weight:bold;
+      letter-spacing:1.5px;
+      text-transform:uppercase;
+    }
+
+    h2.article-title {
+      color:var(--navy);
+      font:bold clamp(28px,5vw,42px)/1.25 Georgia,serif;
+      margin:12px 0 18px;
+    }
+
+    .dek {
+      color:var(--muted);
+      font-size:18px;
+      border-left:3px solid var(--gold);
+      padding-left:18px;
+      margin:0 0 32px;
+    }
+
+    article h2 {
+      color:var(--navy);
+      font:bold 24px/1.35 Georgia,serif;
+      margin:38px 0 12px;
+    }
+
+    article p { margin:0 0 17px; }
+
+    article ul, article ol {
+      padding-left:26px;
+      margin:0 0 20px;
+    }
+
+    article li { margin:7px 0; }
+
+    .discussion, .references {
+      background:var(--light);
+      border:1px solid var(--border);
+      padding:22px 25px;
+      margin-top:38px;
+      border-radius:4px;
+    }
+
+    .discussion h2, .references h2 { margin-top:0; }
+
+    .signature {
+      margin-top:25px;
+      color:var(--muted);
+      font-style:italic;
+    }
+
+    .back {
+      display:inline-block;
+      margin-top:35px;
+      padding:11px 18px;
+      background:var(--navy);
+      color:#fff;
+      text-decoration:none;
+      border-radius:3px;
+      font-size:13px;
+      font-weight:bold;
+    }
+
+    footer {
+      background:#0a1e35;
+      color:#dce5ee;
+      text-align:center;
+      padding:32px 6%;
+    }
+
+    footer strong {
+      color:#fff;
+      font:bold 18px Georgia,serif;
+    }
+
+    footer p {
+      margin:7px 0 0;
+      font-size:12px;
+      color:#aebdcd;
+    }
+
+    @media(max-width:600px) {
+      main { padding:35px 20px 55px; }
+      nav .inner { gap:12px; }
+      .dek { font-size:16px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    AN INDEPENDENT KNOWLEDGE-SHARING PLATFORM
+  </div>
+
+  <header>
+    <div class="brand" style="display:flex;align-items:center;gap:18px;">
+      <a href="index.html">
+        <img src="jay-logo.webp"
+             alt="Jabiru Academia Yuppies logo"
+             style="width:120px;height:auto;border-radius:6px;">
+      </a>
+
+      <div>
+        <h1>JABIRU ACADEMIA YUPPIES</h1>
+        <p>Ideas. Perspectives. Solutions.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="inner">
+      <a href="index.html">HOME</a>
+      <a href="index.html#education">EDUCATION</a>
+      <a href="index.html#politics">POLITICS</a>
+      <a href="index.html#business">BUSINESS</a>
+      <a href="index.html#economy">ECONOMY</a>
+      <a href="index.html#society">SOCIETY</a>
+      <a href="index.html#technology">TECHNOLOGY</a>
+      <a href="index.html#editorials">EDITORIALS</a>
+      <a href="index.html#about">ABOUT</a>
+      <a href="index.html#contact">CONTACT</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="crumb">
+      <a href="index.html">Home</a> /
+      <a href="index.html#editorials">Opinions &amp; Editorials</a> /
+      Article Title
+    </div>
+
+    <!-- EDIT: Enter the appropriate category -->
+    <div class="category">
+      Politics &amp; Governance · Opinions &amp; Editorials
+    </div>
+
+    <!-- EDIT: Enter your article title -->
+    <h2 class="article-title">
+      YOUR ARTICLE TITLE GOES HERE
+    </h2>
+
+    <!-- EDIT: Enter your introductory summary -->
+    <p class="dek">
+      Write a short introductory paragraph that summarises
+      the central argument or issue addressed in your article.
+    </p>
+
+    <article>
+
+      <!-- EDIT: Replace this section with your article -->
+
+      <h2>YOUR FIRST SECTION HEADING</h2>
+
+      <p>
+        Begin writing your article here. Replace this sample
+        paragraph with your own content.
+      </p>
+
+      <p>
+        Add further paragraphs as necessary.
+      </p>
+
+      <h2>YOUR SECOND SECTION HEADING</h2>
+
+      <p>
+        Continue your article here.
+      </p>
+
+      <!-- Add more headings and paragraphs as needed -->
+
+    </article>
+
+    <section class="discussion">
+      <h2>LET'S DISCUSS</h2>
+
+      <ol>
+        <li>Insert your first discussion question.</li>
+        <li>Insert your second discussion question.</li>
+        <li>Insert your third discussion question.</li>
+      </ol>
+
+      <p>
+        <strong>
+          Share your thoughts respectfully.
+          Constructive disagreement is welcome.
+        </strong>
+      </p>
+
+      <p class="signature">
+        Jabiru Academia Yuppies (JAY) —
+        Ideas. Perspectives. Solutions.
+      </p>
+    </section>
+
+    <!-- Keep this section if your article has genuine references -->
+    <section class="references">
+      <h2>REFERENCES AND FURTHER READING</h2>
+
+      <ol>
+        <li>Insert a genuine, verifiable reference here.</li>
+        <li>Insert another reference here.</li>
+      </ol>
+    </section>
+
+    <a class="back" href="index.html#editorials">
+      &larr; BACK TO JAY PUBLICATIONS
+    </a>
+
+  </main>
+
+  <footer>
+    <strong>JABIRU ACADEMIA YUPPIES</strong>
+    <p>Ideas. Perspectives. Solutions.</p>
+    <p>
+      &copy; <span id="year"></span>
+      Jabiru Academia Yuppies. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
