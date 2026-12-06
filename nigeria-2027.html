@@ -65,8 +65,33 @@
 .article-meta strong {
   color: var(--navy);
 }
-    article h2 { color:var(--navy); font: bold 24px/1.35 Georgia,serif; margin:38px 0 12px; }
+   
+article h2 {
+  color:var(--navy);
+  font:bold 23px/1.35 Georgia,serif;
+  margin:42px 0 16px;
+  padding-bottom:9px;
+  border-bottom:1px solid var(--gold);
+}
+
     article p { margin:0 0 17px; }
+    
+.editorial-image {
+  display:block;
+  width:100%;
+  height:auto;
+  margin:25px 0 30px;
+  border-radius:8px;
+}
+
+    
+article p.drop-cap::first-letter {
+  float:left;
+  font:bold 64px/0.85 Georgia,serif;
+  color:var(--gold);
+  padding:5px 9px 0 0;
+}
+
     article ul, article ol { padding-left:26px; margin:0 0 20px; }
     article li { margin:7px 0; }
     .discussion, .references { background:var(--light); border:1px solid var(--border); padding:22px 25px; margin-top:38px; border-radius:4px; }
@@ -76,7 +101,22 @@
     footer { background:#0a1e35; color:#dce5ee; text-align:center; padding:32px 6%; }
     footer strong { color:#fff; font: bold 18px Georgia,serif; }
     footer p { margin:7px 0 0; font-size:12px; color:#aebdcd; }
-    @media(max-width:600px) { main{padding:35px 20px 55px;} nav .inner{gap:12px;} .dek{font-size:16px;} }
+   
+@media(max-width:600px) {
+  main { padding:35px 20px 55px; }
+  nav .inner { gap:12px; }
+  .dek { font-size:16px; }
+
+  article h2 {
+    font-size:20px;
+    margin:32px 0 14px;
+  }
+
+  article p.drop-cap::first-letter {
+    font-size:54px;
+  }
+}
+
   </style>
 </head>
 <body>
@@ -104,14 +144,21 @@
     <div class="category">Politics &amp; Governance · Opinions &amp; Editorials</div>
     <h2 class="article-title">NIGERIA 2027: WILL VOTERS CHOOSE PERFORMANCE OR POLITICAL LOYALTY?</h2>
     <p class="dek">As Nigeria approaches another general election in 2027, an important question deserves serious consideration: will voters make their decisions based on the performance, competence and character of candidates, or will political loyalty, party affiliation, ethnic considerations and personal sentiments continue to dominate the electoral process?</p>
-     <!-- ARTICLE PUBLICATION DETAILS -->
+    
+<img
+  src="nigeria-2027-illustration.png"
+  alt="Editorial illustration accompanying JAY's article on Nigeria's 2027 elections and voters' choices."
+  class="editorial-image"
+>
+ 
+    <!-- ARTICLE PUBLICATION DETAILS -->
 <div class="article-meta">
   <p><strong>Published:</strong> 3 November 2026</p>
   <p><strong>Author:</strong> Oluwaseun Olaoluwa Agagu</p>
   <p><strong>Publisher:</strong> Jabiru Academia Yuppies (JAY)</p>
 </div>
     <article>
-      <p>Elections are not merely opportunities to support political parties or celebrate familiar political figures. They are opportunities for citizens to make decisions about the leadership, direction and future of their country.</p>
+     <p class="drop-cap">Elections are not merely opportunities to support political parties or celebrate familiar political figures. They are opportunities for citizens to make decisions about the leadership, direction and future of their country.</p>
       <p>Yet, one recurring challenge in Nigerian politics is the tendency of some voters to defend political parties and candidates regardless of their records, shortcomings or failures. In some circumstances, political loyalty appears to take precedence over accountability.</p>
       <p>This raises an important concern: when citizens consistently place party loyalty above performance, how can elected leaders be encouraged to serve responsibly?</p>
 
