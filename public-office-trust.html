@@ -69,10 +69,11 @@
 .article-meta strong {
   color: var(--navy);
 }
-    article h2 {
+   article h2 {
   color:var(--navy);
-  font: bold 21px/1.35 Georgia,serif;
+  font: bold clamp(16px, 2.3vw, 21px)/1.35 Georgia,serif;
   margin:38px 0 12px;
+  white-space:nowrap;
 }
     article p { margin:0 0 17px; }
     article ul, article ol { padding-left:26px; margin:0 0 20px; }
@@ -84,7 +85,12 @@
     footer { background:#0a1e35; color:#dce5ee; text-align:center; padding:32px 6%; }
     footer strong { color:#fff; font: bold 18px Georgia,serif; }
     footer p { margin:7px 0 0; font-size:12px; color:#aebdcd; }
-    @media(max-width:600px) { main{padding:35px 20px 55px;} nav .inner{gap:12px;} .dek{font-size:16px;} }
+   @media(max-width:600px) {
+  main { padding:35px 20px 55px; }
+  nav .inner { gap:12px; }
+  .dek { font-size:16px; }
+  article h2 { white-space:normal; }
+}
   </style>
 </head>
 <body>
@@ -176,7 +182,7 @@
 <p>The International Budget Partnership's 2025 assessment identified weaknesses in Nigeria's legislative and audit oversight, particularly in the scrutiny of budget implementation and audit reports.</p>
 <p>This reinforces the need for stronger institutional oversight and greater public access to the findings of those institutions.</p>
 <p>Legislative oversight should serve the public interest, not become a tool for political protection, intimidation or selective accountability.</p>
-<h2 style="font-size: 18px;">THE RIGHT TO KNOW: WHAT THE FREEDOM OF INFORMATION ACT OFFERS</h2>
+<h2>THE RIGHT TO KNOW: WHAT THE FREEDOM OF INFORMATION ACT OFFERS</h2>
 <p>Accountability becomes difficult when citizens cannot access information about government activities.</p>
 <p>Nigeria's Freedom of Information Act 2011 provides a legal framework through which members of the public can request access to information held by public institutions, subject to the exemptions provided by the Act.</p>
 <p>The law is important because citizens should not have to rely exclusively on political speeches, press releases or unofficial reports to understand how public institutions operate.</p>
