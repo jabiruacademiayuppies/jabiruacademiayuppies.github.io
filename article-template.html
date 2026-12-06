@@ -143,11 +143,14 @@
   color: var(--navy);
 }
 
-    article h2 {
-      color:var(--navy);
-      font:bold 24px/1.35 Georgia,serif;
-      margin:38px 0 12px;
-    }
+   
+article h2 {
+  color:var(--navy);
+  font:bold 23px/1.35 Georgia,serif;
+  margin:42px 0 16px;
+  padding-bottom:9px;
+  border-bottom:1px solid var(--gold);
+}
 
     article p { margin:0 0 17px; }
 
@@ -155,6 +158,13 @@
       padding-left:26px;
       margin:0 0 20px;
     }
+    
+article p.drop-cap::first-letter {
+  float:left;
+  font:bold 64px/0.85 Georgia,serif;
+  color:var(--gold);
+  padding:5px 9px 0 0;
+}
 
     article li { margin:7px 0; }
 
@@ -204,11 +214,22 @@
       color:#aebdcd;
     }
 
-    @media(max-width:600px) {
-      main { padding:35px 20px 55px; }
-      nav .inner { gap:12px; }
-      .dek { font-size:16px; }
-    }
+   
+@media(max-width:600px) {
+  main { padding:35px 20px 55px; }
+  nav .inner { gap:12px; }
+  .dek { font-size:16px; }
+
+  article h2 {
+    font-size:20px;
+    margin:32px 0 14px;
+  }
+
+  article p.drop-cap::first-letter {
+    font-size:54px;
+  }
+}
+
   </style>
 </head>
 
@@ -273,10 +294,10 @@
 
       <h2>YOUR FIRST SECTION HEADING</h2>
 
-      <p>
-        Begin writing your article here. Replace this sample
-        paragraph with your own content.
-      </p>
+      <p class="drop-cap">
+  Begin writing your article here. Replace this sample
+  paragraph with your own content.
+</p>
 
       <p>
         Add further paragraphs as necessary.
