@@ -82,7 +82,7 @@
     header {
       background: var(--navy-dark);
       color: var(--white);
-      padding: 20px 6%;
+      padding: 19px 6%;
     }
 
     .header-inner {
@@ -92,42 +92,79 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 15px;
+      gap: 18px;
     }
 
     .brand {
       font-family: Georgia, serif;
-      font-size: 20px;
+      font-size: 18px;
       font-weight: bold;
       letter-spacing: 1px;
     }
 
     nav {
       display: flex;
-      gap: 20px;
+      align-items: center;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
     nav a {
+      display: inline-block;
+      padding: 9px 19px;
+      border: 1px solid var(--gold);
+      border-radius: 25px;
       color: white;
       text-decoration: none;
       font-size: 13px;
+      font-weight: bold;
+      transition: background 0.25s ease,
+                  color 0.25s ease,
+                  transform 0.25s ease;
+    }
+
+    nav a:first-child {
+      background: transparent;
+    }
+
+    nav a:last-child {
+      background: var(--gold);
+      color: var(--navy-dark);
     }
 
     nav a:hover {
-      color: #e2c78e;
+      background: white;
+      color: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    nav a:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 3px;
     }
 
     .hero {
       background: linear-gradient(135deg, #102b4e, #1c426c);
       color: white;
       text-align: center;
-      padding: 85px 20px 75px;
+      padding: 65px 20px 75px;
     }
 
     .hero-inner {
       max-width: 850px;
       margin: auto;
+    }
+
+    .profile-photo {
+      width: 155px;
+      height: 155px;
+      display: block;
+      margin: 0 auto 25px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50%;
+      border: 4px solid var(--gold);
+      box-shadow: 0 5px 22px rgba(0, 0, 0, 0.3);
     }
 
     .eyebrow {
@@ -257,17 +294,32 @@
 
     @media (max-width: 650px) {
       .header-inner {
+        flex-direction: column;
         justify-content: center;
         text-align: center;
       }
 
+      .brand {
+        font-size: 16px;
+      }
+
       nav {
         justify-content: center;
-        gap: 14px;
+        gap: 10px;
+      }
+
+      nav a {
+        padding: 8px 15px;
+        font-size: 12px;
       }
 
       .hero {
-        padding: 60px 20px;
+        padding: 55px 20px 60px;
+      }
+
+      .profile-photo {
+        width: 140px;
+        height: 140px;
       }
 
       main {
@@ -292,16 +344,30 @@
     <div class="header-inner">
       <div class="brand">OLUWASEUN OLAOLUWA AGAGU</div>
 
-      <nav>
-        <a href="https://jabiruacademiayuppies.github.io/">JAY</a>
-        <a href="https://thankgodgospel.com/">Thank God Gospel</a>
+      <nav aria-label="Main navigation">
+        <a href="https://jabiruacademiayuppies.github.io/">
+          JAY Editorials
+        </a>
+
+        <a href="https://thankgodgospel.com/">
+          Thank God Gospel
+        </a>
       </nav>
     </div>
   </header>
 
   <div class="hero">
     <div class="hero-inner">
-      <div class="eyebrow">Writer · Publisher · Gospel Music Artist</div>
+
+      <img
+        src="oluwaseun-olaoluwa-agagu-profile.png"
+        alt="Oluwaseun Olaoluwa Agagu – Writer, Publisher and Gospel Music Artist"
+        class="profile-photo"
+      >
+
+      <div class="eyebrow">
+        Writer · Publisher · Gospel Music Artist
+      </div>
 
       <h1>Oluwaseun Olaoluwa Agagu</h1>
 
@@ -314,6 +380,7 @@
         committed to knowledge-sharing, constructive dialogue
         and spreading the Gospel through music.
       </p>
+
     </div>
   </div>
 
@@ -464,6 +531,7 @@
     <p><strong>Oluwaseun Olaoluwa Agagu</strong></p>
     <p>Writer. Publisher. Gospel Music Artist.</p>
     <p>Also known as Thank God.</p>
+
     <p>
       <a href="https://jabiruacademiayuppies.github.io/">
         Jabiru Academia Yuppies
@@ -473,6 +541,7 @@
         Thank God Gospel
       </a>
     </p>
+
     <p>© 2026 Oluwaseun Olaoluwa Agagu. All rights reserved.</p>
   </footer>
 
